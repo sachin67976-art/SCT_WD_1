@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Travel Explorer helps travelers discover beautiful destinations, curated tour packages, and memorable guided experiences.">
+  <title>Travel Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Fixed navigation with desktop links and a mobile hamburger menu -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a class="logo" href="#home" aria-label="Travel Explorer home">
+        <span class="logo-mark" aria-hidden="true">TE</span>
+        <span>Travel Explorer</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-controls="navLinks" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a class="nav-link active" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#destinations">Destinations</a></li>
+        <li><a class="nav-link" href="#packages">Packages</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero section -->
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Curated journeys for curious travelers</p>
+        <h1 id="hero-title">Explore the World With Us</h1>
+        <p class="hero-subtitle">Discover breathtaking places, trusted guides, and seamless tours designed around the moments you will remember.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#destinations">Explore Destinations</a>
+          <a class="btn btn-secondary" href="#contact">Book Now</a>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#destinations" aria-label="Scroll to popular destinations">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Popular destinations -->
+    <section class="section destinations" id="destinations" aria-labelledby="destinations-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Popular destinations</p>
+        <h2 id="destinations-title">Places Travelers Love</h2>
+        <p>Handpicked escapes with vivid scenery, rich culture, and flexible travel options.</p>
+      </div>
+
+      <div class="destination-grid">
+        <article class="destination-card reveal">
+          <img src="images/destination-bali.jpg" alt="Rice terraces and tropical coastline in Bali, Indonesia">
+          <div class="card-body">
+            <h3>Bali, Indonesia</h3>
+            <p>Temple visits, serene beaches, and lush jungle stays in one unforgettable island escape.</p>
+            <div class="card-footer">
+              <span class="price">$899</span>
+              <a class="text-btn" href="#contact">Explore</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="destination-card reveal">
+          <img src="images/destination-maldives.jpg" alt="White sand beach and turquoise water in the Maldives">
+          <div class="card-body">
+            <h3>Maldives</h3>
+            <p>Overwater villas, reef snorkeling, and slow mornings surrounded by clear blue water.</p>
+            <div class="card-footer">
+              <span class="price">$1,299</span>
+              <a class="text-btn" href="#contact">Explore</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="destination-card reveal">
+          <img src="images/destination-santorini.jpg" alt="Blue-domed church overlooking the sea in Santorini, Greece">
+          <div class="card-body">
+            <h3>Santorini, Greece</h3>
+            <p>Cliffside villages, sunset sailing, and Mediterranean flavors across the Aegean coast.</p>
+            <div class="card-footer">
+              <span class="price">$1,099</span>
+              <a class="text-btn" href="#contact">Explore</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="destination-card reveal">
+          <img src="images/destination-tokyo.jpg" alt="Tokyo city street with glowing signs at night">
+          <div class="card-body">
+            <h3>Tokyo, Japan</h3>
+            <p>Neon neighborhoods, historic shrines, food markets, and carefully guided city adventures.</p>
+            <div class="card-footer">
+              <span class="price">$1,199</span>
+              <a class="text-btn" href="#contact">Explore</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="destination-card reveal">
+          <img src="images/destination-swiss-alps.jpg" alt="Mountain lake with dramatic alpine peaks in Switzerland">
+          <div class="card-body">
+            <h3>Swiss Alps</h3>
+            <p>Scenic trains, mountain lodges, lake towns, and crisp alpine air in every direction.</p>
+            <div class="card-footer">
+              <span class="price">$1,499</span>
+              <a class="text-btn" href="#contact">Explore</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="destination-card reveal">
+          <img src="images/destination-cappadocia.jpg" alt="Hot air balloons floating over Cappadocia, Turkey">
+          <div class="card-body">
+            <h3>Cappadocia, Turkey</h3>
+            <p>Balloon rides, cave hotels, ancient valleys, and surreal sunrise landscapes.</p>
+            <div class="card-footer">
+              <span class="price">$999</span>
+              <a class="text-btn" href="#contact">Explore</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Tour packages -->
+    <section class="section packages" id="packages" aria-labelledby="packages-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Featured packages</p>
+        <h2 id="packages-title">Flexible Tours, Planned End to End</h2>
+        <p>Choose a travel style and we will handle the route, stays, transfers, and local experiences.</p>
+      </div>
+
+      <div class="package-grid">
+        <article class="package-card reveal">
+          <div>
+            <p class="package-tag">Adventure</p>
+            <h3>Mountain Escape</h3>
+            <p class="duration">7 Days / 6 Nights</p>
+          </div>
+          <p class="package-price">$1,250</p>
+          <ul>
+            <li>Guided hiking routes</li>
+            <li>Premium lodge stays</li>
+            <li>Daily breakfast and transfers</li>
+          </ul>
+          <a class="btn btn-dark" href="#contact">Book Now</a>
+        </article>
+
+        <article class="package-card featured reveal">
+          <div>
+            <p class="package-tag">Best Seller</p>
+            <h3>Island Discovery</h3>
+            <p class="duration">5 Days / 4 Nights</p>
+          </div>
+          <p class="package-price">$980</p>
+          <ul>
+            <li>Beachfront hotel stay</li>
+            <li>Snorkeling and sunset cruise</li>
+            <li>Airport pickup included</li>
+          </ul>
+          <a class="btn btn-primary" href="#contact">Book Now</a>
+        </article>
+
+        <article class="package-card reveal">
+          <div>
+            <p class="package-tag">Culture</p>
+            <h3>Heritage Trail</h3>
+            <p class="duration">9 Days / 8 Nights</p>
+          </div>
+          <p class="package-price">$1,680</p>
+          <ul>
+            <li>Local expert guides</li>
+            <li>Museum and monument passes</li>
+            <li>Small-group food tours</li>
+          </ul>
+          <a class="btn btn-dark" href="#contact">Book Now</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Why choose us -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Why choose us</p>
+        <h2 id="about-title">Travel Support You Can Trust</h2>
+        <p>Thoughtful planning, reliable partners, and responsive support before and during your trip.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card reveal">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7H14a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </span>
+          <h3>Best Prices</h3>
+          <p>Transparent pricing and seasonal offers without hidden booking surprises.</p>
+        </article>
+
+        <article class="feature-card reveal">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 21s7-4.5 7-11a7 7 0 1 0-14 0c0 6.5 7 11 7 11Z"/><path d="M12 10.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/></svg>
+          </span>
+          <h3>Expert Guides</h3>
+          <p>Local specialists help you understand the stories behind every place.</p>
+        </article>
+
+        <article class="feature-card reveal">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-5"/></svg>
+          </span>
+          <h3>Safe Travel</h3>
+          <p>Verified operators, practical travel advice, and dependable itinerary care.</p>
+        </article>
+
+        <article class="feature-card reveal">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 16 0v5a3 3 0 0 1-3 3h-2"/><path d="M18 12h2v4h-2zM4 12h2v4H4z"/><path d="M13 20h-2"/></svg>
+          </span>
+          <h3>24/7 Support</h3>
+          <p>Fast assistance whenever plans shift or questions come up on the road.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials" aria-labelledby="testimonials-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Traveler stories</p>
+        <h2 id="testimonials-title">Loved by Explorers</h2>
+      </div>
+
+      <div class="testimonial-grid">
+        <article class="testimonial-card reveal">
+          <p>"The Bali itinerary felt effortless. Every transfer, guide, and hotel was exactly where it needed to be."</p>
+          <div>
+            <strong>Aarav Mehta</strong>
+            <span>Family traveler</span>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal">
+          <p>"Our guide in Tokyo made the city feel personal. We discovered food spots we would never have found alone."</p>
+          <div>
+            <strong>Maya Collins</strong>
+            <span>Solo explorer</span>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal">
+          <p>"Booking was simple, support was quick, and the Swiss Alps package was beautifully organized."</p>
+          <div>
+            <strong>Daniel Reyes</strong>
+            <span>Adventure guest</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Animated statistics -->
+    <section class="stats" aria-label="Travel Explorer statistics">
+      <div class="stats-grid reveal">
+        <div class="stat-item">
+          <span class="counter" data-target="12000">0</span>
+          <p>Happy Travelers</p>
+        </div>
+        <div class="stat-item">
+          <span class="counter" data-target="85">0</span>
+          <p>Destinations</p>
+        </div>
+        <div class="stat-item">
+          <span class="counter" data-target="240">0</span>
+          <p>Tours</p>
+        </div>
+        <div class="stat-item">
+          <span class="counter" data-target="12">0</span>
+          <p>Years of Experience</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section gallery" aria-labelledby="gallery-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Gallery</p>
+        <h2 id="gallery-title">Moments Worth the Journey</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <img class="reveal" src="images/gallery-mountains.jpg" alt="Snow-covered mountain peaks under a clear sky">
+        <img class="reveal" src="images/gallery-canyon.jpg" alt="Traveler looking across a desert canyon">
+        <img class="reveal" src="images/gallery-mountain-road.jpg" alt="Mountain road leading toward a lake">
+        <img class="reveal" src="images/gallery-venice.jpg" alt="Gondolas on a canal in Venice">
+        <img class="reveal" src="images/gallery-road-trip.jpg" alt="Traveler standing beside a van on a scenic road">
+        <img class="reveal" src="images/gallery-coastal-village.jpg" alt="Colorful coastal village on a cliff in Italy">
+      </div>
+    </section>
+
+    <!-- Contact form with JavaScript validation -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-layout">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Start planning</p>
+          <h2 id="contact-title">Tell Us Where You Want to Go</h2>
+          <p>Send a quick note and our travel team will help shape the right destination, pace, and package for your trip.</p>
+          <ul class="contact-details">
+            <li>hello@travelexplorer.com</li>
+            <li>+1 555 0198 224</li>
+            <li>Open daily, 9:00 AM - 8:00 PM</li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+            <small class="error-message"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <small class="error-message"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <small class="error-message"></small>
+          </div>
+
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <p class="success-message" id="successMessage" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <a class="logo footer-logo" href="#home">
+          <span class="logo-mark" aria-hidden="true">TE</span>
+          <span>Travel Explorer</span>
+        </a>
+        <p>Professional travel planning for memorable journeys across the world.</p>
+      </div>
+
+      <div>
+        <h2>Quick Links</h2>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Follow Us</h2>
+        <div class="social-links">
+          <a href="#" aria-label="Travel Explorer on Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-3 0-5 2-5 5v3H6v4h3v4h4v-4h3l1-4h-4V9c0-.6.4-1 1-1Z"/></svg>
+          </a>
+          <a href="#" aria-label="Travel Explorer on Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/><path d="M17.5 6.8h.1"/></svg>
+          </a>
+          <a href="#" aria-label="Travel Explorer on X">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 12.5 16H20L7.5 4H4Z"/><path d="M4 20 20 4"/></svg>
+          </a>
+          <a href="#" aria-label="Travel Explorer on YouTube">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8.2a3 3 0 0 0-2.1-2.1C17 5.6 12 5.6 12 5.6s-5 0-6.9.5A3 3 0 0 0 3 8.2 31 31 0 0 0 3 16a3 3 0 0 0 2.1 2.1c1.9.5 6.9.5 6.9.5s5 0 6.9-.5A3 3 0 0 0 21 16a31 31 0 0 0 0-7.8Z"/><path d="m10 9 5 3-5 3V9Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 Travel Explorer. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
